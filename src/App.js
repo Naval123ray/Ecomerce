@@ -1,7 +1,4 @@
 
-import Newproduct from './react hooks/newproduct';
-import Productlist from './react hooks/productlist';
-import Mydashboard from './react hooks/dashboard';
 import MyHome from './react hooks/Home';
 import MyLogin from './react hooks/login';
 import MyCart from './react hooks/cart';
@@ -34,7 +31,7 @@ function App() {
 
         <Routes>
             <Route exact path="/" element={<MyHome/> }/> 
-            <Route exact path="/login" element={<MyLogin/> }/> 
+            <Route exact path="/login" element={<MyLogin/>}/> 
             <Route exact path="/cart" element={<MyCart/> }/>
         </Routes>
 

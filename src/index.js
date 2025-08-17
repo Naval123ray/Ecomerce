@@ -11,7 +11,7 @@ import reportWebVitals from './reportWebVitals';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 
-let id = localStorage.getItem("userid"); 
+let id = localStorage.getItem("usertype"); 
 // fetching userid from browser memory but it is not exists so it return null
 
 if(id===null){
